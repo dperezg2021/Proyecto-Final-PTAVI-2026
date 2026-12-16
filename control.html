@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Sala de control</title>
+  <style>
+    body { font-family: sans-serif; margin: 1em; }
+    #grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1em; }
+    .tile { border: 1px solid #999; padding: .5em; }
+    .tile video { width: 100%; background: #000; }
+    .tile pre { font-size: 12px; margin: .3em 0 0; }
+  </style>
+</head>
+<body>
+  <h1>Sala de control</h1>
+  <ul id="cameras"><!--CAMARAS--></ul>
+  <button id="watch">Ver las cámaras marcadas</button>
+  <div id="grid"></div>
+  <script src="/control.js"></script>
+</body>
+</html>
