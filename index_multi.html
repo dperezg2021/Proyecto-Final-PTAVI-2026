@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebRTC Video Demo Multi</title>
+    <style>
+      button { padding: 8px 16px; }
+      video { width: 100%; }
+      .option { margin-bottom: 8px; }
+      #media { max-width: 1280px; }
+    </style>
+    <script src="viewer_multi.js"></script>
+</head>
+<body>
+
+<div class="option">
+    <input id="use-stun" type="checkbox"/>
+    <label for="use-stun">Use STUN server</label>
+</div>
+<button id="sesion1" class="play" onclick="start('Sesión 1');">Muestra sesión 1</button>
+<button id="sesion2" class="play" onclick="start('Sesión 2');">Muestra sesión 2</button>
+<button id="stop" style="display: none" onclick="stop()">Stop</button>
+
+<div id="media">
+    <h2>Video</h2>
+    <audio id="audio" autoplay="true"></audio>
+    <video id="video" autoplay="true" playsinline="true"></video>
+</div>
+
+</body>
+</html>
